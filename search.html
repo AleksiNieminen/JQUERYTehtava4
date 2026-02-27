@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Haku</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="aquarium">
+      <h2>Hae puhelinnumero</h2>
+      <form id="form">
+        <label>Syötä nimi:</label>
+        <input
+          name="nimi"
+          id="nimi"
+          type="text"
+          size="20"
+          placeholder="Esim. Matti"
+        />
+        <br /><br />
+        <label>Puhelinnumero:</label>
+        <input name="puhelin" id="puhelin" type="text" size="20" readonly />
+        <br /><br />
+        <input name="submit" type="button" value="Hae puhelinnumero" />
+      </form>
+      <br />
+      <a href="index.html">Takaisin pääsivulle</a>
+    </div>
+    <script src="scriptSearch.js"></script>
+  </body>
+</html>
